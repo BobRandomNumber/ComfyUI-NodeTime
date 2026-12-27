@@ -1,0 +1,15 @@
+[project]
+
+dependencies = []
+name = "nodetime"
+description = "Per-node execution time display for ComfyUI (legacy LiteGraph canvas + Nodes 2.0 Vue renderer)."
+version = "1.0.0"
+license = "MIT"
+
+[project.urls]
+Repository = "https://github.com/BobRandomNumber/ComfyUI-NodeTime"
+"Bug Tracker" = "https://github.com/BobRandomNumber/ComfyUI-NodeTime/issues"
+
+[tool.comfy]
+PublisherId = "bobrandomnumber"
+DisplayName = "ComfyUI-NodeTime"
