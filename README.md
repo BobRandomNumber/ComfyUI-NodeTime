@@ -33,7 +33,7 @@ ComfyUI Settings → NodeTime → General:
 ## Installation
 
 1. ```bash
-   Git Clone https://github.com/BobRandomNumber/ComfyUI-NodeTime.git
+   Git clone https://github.com/BobRandomNumber/ComfyUI-NodeTime.git
    ```
    into ComfyUI/custom_nodes/
    
