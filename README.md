@@ -1,15 +1,14 @@
 # ComfyUI-NodeTime
 
-Per-node execution time for [ComfyUI](https://github.com/comfyanonymous/ComfyUI):
-every executed node wears a small pill badge showing how long it took,
-attached to its top-right corner. Works in both renderers — the legacy
+Per-node execution time for [ComfyUI](https://github.com/comfyanonymous/ComfyUI).
+Every executed node wears a small pill badge showing how long its execution took. Works in both renderers — the legacy
 LiteGraph canvas and the Nodes 2.0 (Vue) renderer.
 
 Pure UI extension: it registers no nodes.
 
 ## Features
 
-- **Time pills** on executed nodes: `850ms` · `3.42s` · `1m05s` ect.
+- **Time pills** on executed nodes: `850ms` · `3.42s` · `1m05s` etc.
 - **Live timer** on the running node — ticks in real time and freezes at the
   true total when the node finishes
 - **Subgraph aggregation**: container nodes show the live-ticking sum of
