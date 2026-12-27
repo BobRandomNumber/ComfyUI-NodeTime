@@ -9,7 +9,7 @@ Pure UI extension: it registers no nodes.
 
 ## Features
 
-- **Time pills** on executed nodes: `850ms` · `3.42s` · `1m05s`
+- **Time pills** on executed nodes: `850ms` · `3.42s` · `1m05s` ect.
 - **Live timer** on the running node — ticks in real time and freezes at the
   true total when the node finishes
 - **Subgraph aggregation**: container nodes show the live-ticking sum of
@@ -33,8 +33,12 @@ ComfyUI Settings → NodeTime → General:
 
 ## Installation
 
-1. `Git Clone https://github.com/BobRandomNumber/ComfyUI-NodeTime.git` into ComfyUI/custom_nodes/:
-2. Restart ComfyUI.
+1. ```bash
+   Git Clone https://github.com/BobRandomNumber/ComfyUI-NodeTime.git
+   ```
+   into ComfyUI/custom_nodes/
+   
+3. Restart ComfyUI.
 
 No extra Python packages are required.
 
