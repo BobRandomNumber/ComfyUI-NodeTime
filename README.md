@@ -18,6 +18,12 @@ Pure UI extension: it registers no nodes.
   frontend fallback when backend events are unavailable
 - **Clean cached runs**: nodes skipped from cache get no badge
 
+Litegraph(Legacy):
+<img width="1663" height="729" alt="litegraph" src="https://github.com/user-attachments/assets/021c08ef-7db7-4ea4-bb10-800fea68add4" />
+
+Vue(Nodes 2.0):
+<img width="1663" height="749" alt="vue" src="https://github.com/user-attachments/assets/ede28602-162f-4d04-ace5-25e83e63a88b" />
+
 ## Settings
 
 ComfyUI Settings → NodeTime → General:
@@ -67,8 +73,6 @@ No extra Python packages are required.
   (MIT) — event-delta fallback timing and duration formatting
 - [ty0x2333/ComfyUI-Dev-Utils](https://github.com/ty0x2333/ComfyUI-Dev-Utils)
   (MIT) — the `execution.execute` wrapper pattern
-
-Full license texts of both sources: [licenses/](licenses/).
 
 ## License
 
